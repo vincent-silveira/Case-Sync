@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="flatlaf-3.5.4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../JAR Files/flatlaf-3.5.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../JAR Files/glazedlists-1.11.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../JAR Files/mysql-connector-java-8.0.28.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../JAR Files/swingx-all-1.6.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../JAR Files/xchart-3.8.8.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

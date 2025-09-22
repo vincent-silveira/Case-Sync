@@ -1,0 +1,16 @@
+@startuml
+class utility.custom_ui_components.background.CustomBackground {
+- int cornerRadius
+- Color customBg
+- Color customBorder
++ <<Create>> CustomBackground()
++ void setCustomBackground(Color,Color)
++ void resetToThemeBackground()
+# void paintComponent(Graphics)
+}
+
+
+
+
+utility.custom_ui_components.background.JPanel <|-- utility.custom_ui_components.background.CustomBackground
+@enduml
